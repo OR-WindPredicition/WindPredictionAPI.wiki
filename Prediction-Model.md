@@ -13,5 +13,5 @@ The features that we will be training the dataset on are as follows:
 - [The estimated wind power generated](https://www.windpowerengineering.com/calculate-wind-power-output/) (kW) 
 
 # Training script
-OpenRemote requested us to make this device learn from its own predictions. So far we have come up with one feasible way to let the network learn from itself. This is by storing all of the predictions about the current weather situation 
+OpenRemote requested us to make this device learn from its own predictions. So far we have come up with one feasible way to let the network learn from itself. In our solution, we store all of the predictions that the model has made in a temporary dataset. Once enough time has passed and the prediction is currently ongoing, we can request the actual currently generated power and merge this into the temporary dataset too. We would be able to train this model on weekends, or on a secondary server and upload it once it is finished training with the new data. 
  
