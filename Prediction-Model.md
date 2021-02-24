@@ -10,7 +10,8 @@ The features that we will be training the dataset on are as follows:
 - Wind speed (km/h)
 - Wind degrees (°)
 - Weather ID (int)
+- [The estimated wind power generated](https://www.windpowerengineering.com/calculate-wind-power-output/) (kW) 
 
 # Training script
-
+OpenRemote requested us to make this device learn from its own predictions. So far we have come up with one feasible way to let the network learn from itself. This is by storing all of the predictions about the current weather situation 
  
