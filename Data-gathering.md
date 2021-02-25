@@ -22,3 +22,5 @@ The flowchart of the data gathering using the anemometer can be found [here](htt
 3. Request OpenWeather data
 4. Merge required OpenWeather data to the value calculated at step 2
 5. Append the merged data to the dataset
+
+![udJSeqO](https://user-images.githubusercontent.com/24968079/109139981-69c2c200-775c-11eb-8133-a6c63c790ccc.png)
