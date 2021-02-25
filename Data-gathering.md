@@ -13,6 +13,8 @@ The problem we are currently facing with this approach is that the installation 
 
 The anemometer is a small device commonly found on weather stations and is used to measure wind speed. This small device can easily be installed at home and can be used to mimic the wind turbine. When used in this setup, we can already start to measure data without having the actual wind turbine installed. 
 
+The details of this can be found on the wiki page covering the [temporary solution](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Gathering-data---Temporary-solution)
+
 ## Flowchart
 
 The flowchart of the data gathering using the anemometer can be found [here](https://i.imgur.com/udJSeqO.png), the summarized version is written below
