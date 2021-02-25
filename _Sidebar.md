@@ -1,6 +1,7 @@
  * [Welcome](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Welcome)
  * [Data Gathering](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Data-gathering)
     * [Installation of the Wind Turbine](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Installation-of-the-wind-turbine)
+    * [Gathering data - Temporary solution](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Gathering-data---Temporary-solution)
  * [Prediction Model](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Prediction-Model)
  * [API Dependencies](API-Dependencies)
  * [Project Structure](Project-Structure)
