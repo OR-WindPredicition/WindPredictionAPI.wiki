@@ -3,7 +3,7 @@ This project is managed using the Maven framework. Using Maven we can manage our
 ### Current Dependencies
 Here is a brief explanation as of what each loaded dependency does in our application.
 
-**Tribuo** is a machine learning API for us to train our model in.
+- **Tribuo** is a machine learning API for us to train our model in.
 
 ### Adding Dependencies
 
