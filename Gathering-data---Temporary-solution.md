@@ -1,3 +1,7 @@
+# What is the approach?
+
+Due to the postponement of the turbine installation, we need to think of alternatives and temporary solutions on how to obtain data. One of these solutions is the application of an anemometer. This anemometer will simulate the wind turbine with the help of a conversion chart. The anemometer will measure the speed and calculates the power that a wind turbine would have given off at that speed if it was standing there. 
+
 ## Flowchart
 
 The flowchart of the data gathering using the anemometer can be found [here](https://i.imgur.com/udJSeqO.png), the summarized version is written below
