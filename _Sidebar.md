@@ -1,4 +1,5 @@
  * [Welcome](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Welcome)
+ * [Project info](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Sprint-setup)
  * [Project Structure](Project-Structure)
  * [Data Gathering](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Data-gathering)
     * [Installation of the Wind Turbine](https://github.com/OR-WindPredicition/WindPredictionAPI/wiki/Installation-of-the-wind-turbine)
