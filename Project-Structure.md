@@ -7,7 +7,7 @@ The system context diagram gives us an insight into the overall architecture of 
 ### Container diagram
 In this diagram we zoom into the functionality of the Prediction API. We can see that the Prediction API also contains modules, like the Turbine and data storage solution. 
 
-![Container diagram](https://user-images.githubusercontent.com/24568700/114037503-58072b00-9881-11eb-97b4-9ff20f92df5e.jpg)
+![Container diagram](https://user-images.githubusercontent.com/24568700/114037500-576e9480-9881-11eb-9685-fe096769cadf.jpg)
 
 ### Component Diagram
 In the component diagram we can see what the components in each container are. This diagram more accurately explains every container by showing all individual components. The explanation of the services are listed below:
